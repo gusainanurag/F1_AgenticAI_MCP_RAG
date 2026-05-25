@@ -1,0 +1,17 @@
+fastf1
+anthropic
+sentence-transformers
+faiss-cpu
+langchain
+langchain-core
+langchain-tavily
+newspaper3k
+beautifulsoup4
+requests
+fastapi
+uvicorn
+mcp
+numpy
+pandas
+langchain-text-splitters
+lxml_html_clean
